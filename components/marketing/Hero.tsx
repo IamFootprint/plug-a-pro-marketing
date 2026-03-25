@@ -12,11 +12,11 @@ export function Hero() {
         {siteConfig.description}
       </p>
       <div className="flex gap-4 justify-center flex-wrap">
-        <Button asChild size="lg">
-          <Link href={siteConfig.links.app}>Get started free</Link>
+        <Button render={<Link href={siteConfig.links.app} />} size="lg">
+          Get started free
         </Button>
-        <Button asChild variant="outline" size="lg">
-          <Link href="/pricing">See pricing</Link>
+        <Button render={<Link href="/pricing" />} variant="outline" size="lg">
+          See pricing
         </Button>
       </div>
     </section>

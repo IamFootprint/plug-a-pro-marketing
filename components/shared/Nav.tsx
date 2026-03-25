@@ -30,8 +30,8 @@ export function Nav() {
         </nav>
         <div className="flex items-center gap-2">
           <ThemeToggle />
-          <Button asChild size="sm">
-            <Link href={siteConfig.links.app}>Get started</Link>
+          <Button render={<Link href={siteConfig.links.app} />} size="sm">
+            Get started
           </Button>
         </div>
       </div>

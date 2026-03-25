@@ -21,7 +21,7 @@ export default function FAQPage() {
   return (
     <div className="py-24 max-w-2xl mx-auto px-4">
       <h1 className="text-4xl font-bold mb-12 text-center">Frequently asked questions</h1>
-      <Accordion type="single" collapsible className="w-full">
+      <Accordion className="w-full">
         {FAQS.map((faq, i) => (
           <AccordionItem key={i} value={`item-${i}`}>
             <AccordionTrigger>{faq.q}</AccordionTrigger>

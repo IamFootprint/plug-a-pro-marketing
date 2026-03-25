@@ -21,7 +21,6 @@ export async function generateMetadata({
   return buildMetadata({
     title: post.title,
     description: post.description,
-    image: post.cover,
   });
 }
 

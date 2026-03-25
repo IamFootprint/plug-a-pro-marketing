@@ -58,8 +58,8 @@ export function PricingCards() {
               </li>
             ))}
           </ul>
-          <Button asChild variant={tier.highlighted ? "default" : "outline"} className="w-full">
-            <Link href={tier.href}>{tier.cta}</Link>
+          <Button render={<Link href={tier.href} />} variant={tier.highlighted ? "default" : "outline"} className="w-full">
+            {tier.cta}
           </Button>
         </div>
       ))}

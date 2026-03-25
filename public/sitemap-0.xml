@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+<url><loc>https://myproduct.com</loc><lastmod>2026-03-25T15:51:36.197Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/about</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/blog</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/blog/hello-world</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/changelog</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/changelog/v1.0.0</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/contact</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/docs</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/docs/getting-started</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/faq</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/features</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/opengraph-image</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/pricing</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/privacy</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/terms</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://myproduct.com/waitlist</loc><lastmod>2026-03-25T15:51:36.198Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+</urlset>
