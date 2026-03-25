@@ -11,10 +11,10 @@ export function CTAStrip() {
           Join thousands of teams already using {siteConfig.name}.
         </p>
         <div className="flex gap-4 justify-center flex-wrap">
-          <Button render={<Link href={siteConfig.links.app} />} size="lg">
+          <Button nativeButton={false} render={<Link href={siteConfig.links.app} />} size="lg">
             Get started free
           </Button>
-          <Button render={<Link href="/contact" />} variant="outline" size="lg">
+          <Button nativeButton={false} render={<Link href="/contact" />} variant="outline" size="lg">
             Talk to us
           </Button>
         </div>
