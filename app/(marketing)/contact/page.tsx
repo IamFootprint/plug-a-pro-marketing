@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/metadata";
 import { ContactForm } from "@/components/marketing/ContactForm";
+import { WhatsAppButton } from "@/components/marketing/WhatsAppButton";
 
 export const metadata: Metadata = buildMetadata({ title: "Contact" });
 
@@ -12,7 +13,10 @@ export default function ContactPage() {
         We&apos;d love to hear from you.
       </p>
       <ContactForm />
-      {/* WhatsApp link — wired in Task 14 */}
+      <div className="mt-8 border-t border-border/40 pt-8">
+        <p className="text-sm text-muted-foreground mb-3">Or reach us directly:</p>
+        <WhatsAppButton />
+      </div>
     </div>
   );
 }

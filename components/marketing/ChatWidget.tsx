@@ -7,6 +7,7 @@ import { MessageCircle, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ChatMessages } from "./ChatMessages";
+import { WhatsAppButton } from "./WhatsAppButton";
 
 export function ChatWidget() {
   const [open, setOpen] = useState(false);
@@ -56,7 +57,7 @@ export function ChatWidget() {
           </form>
           {/* WhatsApp escalation — wired in Task 14 */}
           <div className="px-4 py-2 border-t border-border/40 text-xs text-muted-foreground">
-            Prefer a human? {/* <WhatsAppButton compact /> — Task 14 */}
+            Prefer a human? <WhatsAppButton compact />
           </div>
         </div>
       )}

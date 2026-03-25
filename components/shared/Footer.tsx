@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { siteConfig } from "@/lib/metadata";
+import { WhatsAppButton } from "@/components/marketing/WhatsAppButton";
 
 export function Footer() {
   return (
@@ -8,7 +9,7 @@ export function Footer() {
         <div>
           <p className="font-semibold text-foreground mb-1">{siteConfig.name}</p>
           <p>{siteConfig.description}</p>
-          {/* WhatsApp link — wired in Task 14 */}
+          <WhatsAppButton />
         </div>
         <nav className="flex flex-wrap gap-x-8 gap-y-3">
           <div className="flex flex-col gap-2">
