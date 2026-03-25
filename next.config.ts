@@ -31,6 +31,11 @@ const nextConfig: NextConfig = {
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },
+  // turbopack: {} silences the "webpack config present but no turbopack config"
+  // error — Next.js 16 defaults to Turbopack. The VeliteWebpackPlugin below
+  // only runs under webpack (pnpm build); Turbopack handles dev without it.
+  // T5 will add proper Turbopack support for Velite when content layer is wired up.
+  turbopack: {},
   webpack(config) {
     config.plugins.push(new VeliteWebpackPlugin());
     return config;
