@@ -3,6 +3,7 @@ import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import { ThemeProvider } from "next-themes";
 import { buildMetadata } from "@/lib/metadata";
+import { ChatWidget } from "@/components/marketing/ChatWidget";
 import "./globals.css";
 
 export const metadata: Metadata = buildMetadata({});
@@ -22,6 +23,7 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           {children}
+          <ChatWidget />
         </ThemeProvider>
       </body>
     </html>
