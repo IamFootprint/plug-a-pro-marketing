@@ -13,8 +13,7 @@ describe("siteConfig", () => {
 describe("buildMetadata", () => {
   it("includes site name in title", () => {
     const meta = buildMetadata({ title: "Pricing" });
-    expect(typeof meta.title).toBe("string");
-    expect(meta.title as string).toContain("Pricing");
+    expect(meta.title).toBe(`Pricing | ${siteConfig.name}`);
   });
 
   it("falls back to site description", () => {
