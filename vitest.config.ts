@@ -10,6 +10,7 @@ export default defineConfig({
   },
   resolve: {
     alias: {
+      "@/.velite": path.resolve(__dirname, ".velite/index.js"),
       "@": path.resolve(__dirname, "."),
     },
   },
