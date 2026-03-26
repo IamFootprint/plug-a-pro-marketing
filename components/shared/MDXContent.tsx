@@ -12,6 +12,7 @@
 // dynamically at runtime. The server-rendered page wraps this in a server
 // <article>, so the client boundary is isolated to content rendering only.
 
+import { useMemo } from "react";
 import * as runtime from "react/jsx-runtime";
 
 interface MDXContentProps {
@@ -33,7 +34,8 @@ function useMDXComponent(code: string) {
 }
 
 export function MDXContent({ code, components }: MDXContentProps) {
-  const Component = useMDXComponent(code);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const Component = useMemo(() => useMDXComponent(code), [code]);
   return (
     <div className="prose prose-zinc dark:prose-invert max-w-none">
       <Component components={components} />

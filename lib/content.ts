@@ -21,7 +21,8 @@ export async function getAllPosts() {
 }
 
 export async function getPostBySlug(slug: string) {
-  const post = blog.find((p) => bareSlug(p.slug) === slug) ?? null;
+  // Filter drafts so direct URL access to a draft post returns null → 404
+  const post = blog.find((p) => bareSlug(p.slug) === slug && !p.draft) ?? null;
   if (!post) return null;
   return { ...post, slug: bareSlug(post.slug) };
 }

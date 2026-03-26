@@ -9,7 +9,17 @@ import { siteConfig } from "@/lib/metadata";
 export const maxDuration = 30;
 
 export async function POST(request: Request) {
-  const { messages }: { messages: UIMessage[] } = await request.json();
+  let messages: UIMessage[];
+  try {
+    const body = await request.json();
+    if (!Array.isArray(body?.messages)) {
+      return new Response(JSON.stringify({ error: "Invalid request." }), { status: 400 });
+    }
+    messages = body.messages as UIMessage[];
+  } catch {
+    return new Response(JSON.stringify({ error: "Invalid JSON." }), { status: 400 });
+  }
+
   const systemPrompt = await buildChatSystemPrompt();
 
   const result = streamText({
@@ -23,13 +33,14 @@ export async function POST(request: Request) {
         description: "Call when the visitor shares their email address.",
         inputSchema: z.object({ email: z.string().email() }),
         execute: async ({ email }) => {
-          await supabase.from("leads").insert({
+          const { error } = await supabase.from("leads").insert({
             type: "chat",
             email,
             venture: siteConfig.venture,
             source: "chat-widget",
           });
-          return { captured: true };
+          if (error) console.error("[chat] captureLead error:", error.message);
+          return { captured: !error };
         },
       }),
     },

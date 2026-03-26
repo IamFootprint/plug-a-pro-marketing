@@ -25,6 +25,7 @@ export function buildMetadata(overrides: {
     : siteConfig.name;
 
   return {
+    metadataBase: new URL(siteConfig.url),
     title,
     description: overrides.description ?? siteConfig.description,
     openGraph: {
